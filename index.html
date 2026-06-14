@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anirudh Pandey — Full Stack Developer, AI Enthusiast, Startup Builder. CSE Student building things that matter." />
+  <meta name="author" content="Anirudh Pandey" />
+  <meta property="og:title" content="Anirudh Pandey — Developer & Builder" />
+  <meta property="og:description" content="Full Stack Developer, AI Enthusiast, Startup Builder" />
+  <meta property="og:type" content="website" />
+  <title>Anirudh Pandey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <span class="loader-text">AP</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">AP</a>
+    <div class="nav-links">
+      <a href="#about" class="nav-link" data-text="About">About</a>
+      <a href="#skills" class="nav-link" data-text="Skills">Skills</a>
+      <a href="#projects" class="nav-link" data-text="Projects">Projects</a>
+      <a href="#terminal" class="nav-link" data-text="Terminal">Terminal</a>
+      <a href="#contact" class="nav-link nav-link--cta" data-text="Contact">Contact</a>
+    </div>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-links">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#terminal" class="mobile-link">Terminal</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-tag">
+        <span class="tag-dot"></span>
+        Available for opportunities
+      </div>
+
+      <h1 class="hero-name">
+        <span class="hero-name-line">
+          <span class="hero-name-word" data-word="Anirudh">Anirudh</span>
+        </span>
+        <span class="hero-name-line">
+          <span class="hero-name-word" data-word="Pandey">Pandey</span>
+        </span>
+      </h1>
+
+      <div class="hero-descriptor">
+        <span class="hero-descriptor-static">I build</span>
+        <span class="hero-descriptor-cycle" id="descriptorCycle">
+          <span class="descriptor-item active">full-stack products</span>
+          <span class="descriptor-item">AI systems</span>
+          <span class="descriptor-item">startup MVPs</span>
+          <span class="descriptor-item">research tools</span>
+        </span>
+      </div>
+
+      <p class="hero-sub">
+        CS Engineering student. Full-stack developer. AI & automation enthusiast. 
+        I turn ideas into products that actually work.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn--primary">
+          <span>View Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+      </div>
+    </div>
+
+    <div class="hero-side-info">
+      <div class="hero-side-item">
+        <span class="side-num">09</span>
+        <span class="side-label">Projects</span>
+      </div>
+      <div class="hero-side-item">
+        <span class="side-num">02</span>
+        <span class="side-label">Hackathon Wins</span>
+      </div>
+      <div class="hero-side-item">
+        <span class="side-num">∞</span>
+        <span class="side-label">Ideas Building</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label reveal">
+            <span>01 — About</span>
+          </div>
+          <h2 class="section-title reveal">
+            Building things<br />that actually<br /><em>work.</em>
+          </h2>
+
+          <div class="about-portrait reveal">
+            <div class="portrait-frame">
+              <div class="portrait-inner">
+                <div class="portrait-initials">AP</div>
+                <div class="portrait-rings">
+                  <div class="ring ring-1"></div>
+                  <div class="ring ring-2"></div>
+                  <div class="ring ring-3"></div>
+                </div>
+                <div class="portrait-particles" id="portraitParticles"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="about-story reveal">
+            <p class="about-text about-text--lead">
+              I'm a Computer Science Engineering student who believes the best way to learn is to build — then break, then rebuild better.
+            </p>
+            <p class="about-text">
+              My journey started with curiosity about how things work under the hood. That curiosity grew into building full-stack platforms, AI automation tools, and research projects that solve real problems.
+            </p>
+            <p class="about-text">
+              I think like a startup founder. Every project begins with a problem worth solving — then I engineer the most elegant solution I can, as fast as I can, as well as I can.
+            </p>
+          </div>
+
+          <div class="about-pillars reveal">
+            <div class="pillar">
+              <div class="pillar-icon">⬡</div>
+              <div class="pillar-content">
+                <h3>Full Stack</h3>
+                <p>End-to-end products from database schema to pixel-perfect UI</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">◎</div>
+              <div class="pillar-content">
+                <h3>AI & Automation</h3>
+                <p>Building intelligent systems that automate the tedious</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">△</div>
+              <div class="pillar-content">
+                <h3>Research</h3>
+                <p>Publishing work that advances knowledge and solves hard problems</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">□</div>
+              <div class="pillar-content">
+                <h3>Startup Mindset</h3>
+                <p>Move fast, think clearly, ship things worth using</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+  ============================================================ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">02 — Skills</div>
+        <h2 class="section-title">The toolkit.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category reveal" data-category="languages">
+          <div class="skill-category-header">
+            <span class="skill-cat-num">01</span>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item" data-level="85">
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <span class="skill-name">Python</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <span class="skill-name">Java</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span class="skill-name">TypeScript</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <span class="skill-name">C / C++</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" data-category="frameworks">
+          <div class="skill-category-header">
+            <span class="skill-cat-num">02</span>
+            <h3>Frameworks</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item" data-level="82">
+              <span class="skill-name">React.js</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <span class="skill-name">Node.js / Express</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span class="skill-name">Next.js</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <span class="skill-name">Three.js / R3F</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" data-category="tools">
+          <div class="skill-category-header">
+            <span class="skill-cat-num">03</span>
+            <h3>Tools & Databases</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item" data-level="85">
+              <span class="skill-name">MongoDB</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="78">
+              <span class="skill-name">Git / GitHub</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="72">
+              <span class="skill-name">PostgreSQL</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="68">
+              <span class="skill-name">Docker</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" data-category="ai">
+          <div class="skill-category-header">
+            <span class="skill-cat-num">04</span>
+            <h3>AI & Automation</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item" data-level="80">
+              <span class="skill-name">LangChain / LLM APIs</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <span class="skill-name">OpenAI / Gemini APIs</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span class="skill-name">Python ML (NumPy, Pandas)</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <span class="skill-name">Automation Scripting</span>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+  ============================================================ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">03 — Projects</div>
+        <h2 class="section-title">What I've built.</h2>
+      </div>
+    </div>
+
+    <!-- Project 01 — SkillNest -->
+    <div class="project-block reveal" id="proj-skillnest">
+      <div class="project-number">01</div>
+      <div class="container">
+        <div class="project-layout project-layout--left">
+          <div class="project-visual">
+            <div class="project-screen">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="screen-url">skillnest.app</span>
+              </div>
+              <div class="project-screen-body" id="screen-skillnest">
+                <div class="mock-nav">
+                  <div class="mock-logo"></div>
+                  <div class="mock-links"><span></span><span></span><span></span></div>
+                </div>
+                <div class="mock-hero">
+                  <div class="mock-h1"></div>
+                  <div class="mock-h2"></div>
+                  <div class="mock-cta"></div>
+                </div>
+                <div class="mock-cards">
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">React</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">REST API</span>
+            </div>
+            <h3 class="project-title">SkillNest</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Freelancers and students struggle to find each other in a trust-verified, skill-matched marketplace that doesn't charge premium fees.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A full-stack service marketplace with verified profiles, real-time chat, skill-based matching, and a clean bidding system. Built to onboard fast and scale.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 02 — BizGrowth -->
+    <div class="project-block reveal" id="proj-bizgrowth">
+      <div class="project-number">02</div>
+      <div class="container">
+        <div class="project-layout project-layout--right">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">JWT Auth</span>
+              <span class="tag">REST API</span>
+            </div>
+            <h3 class="project-title">BizGrowth Platform</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Small businesses lack affordable, integrated tools for managing leads, tracking growth metrics, and automating client communications.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A B2B platform with user management, authentication systems, lead tracking, and dashboard analytics. Architected for security and speed from day one.</p>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Anirudhpande/BizGrowth" class="project-link project-link--github" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                GitHub
+              </a>
+              <a href="https://biz-growth.vercel.app/" class="project-link project-link--demo" target="_blank" rel="noopener">
+                Live Demo
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-screen">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="screen-url">bizgrowth.io/dashboard</span>
+              </div>
+              <div class="project-screen-body" id="screen-bizgrowth">
+                <div class="mock-sidebar"><span></span><span></span><span></span><span></span></div>
+                <div class="mock-dashboard">
+                  <div class="mock-stats">
+                    <div class="mock-stat"></div>
+                    <div class="mock-stat"></div>
+                    <div class="mock-stat"></div>
+                  </div>
+                  <div class="mock-chart"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 03 — JARVIS -->
+    <div class="project-block reveal" id="proj-jarvis">
+      <div class="project-number">03</div>
+      <div class="container">
+        <div class="project-layout project-layout--left">
+          <div class="project-visual">
+            <div class="project-screen project-screen--dark">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="screen-url">jarvis — AI Assistant</span>
+              </div>
+              <div class="project-screen-body mock-terminal">
+                <div class="terminal-line"><span class="t-prompt">jarvis &gt;</span> <span class="t-text">Good morning. Ready to help.</span></div>
+                <div class="terminal-line"><span class="t-user">you &gt;</span> <span class="t-text">Summarize my emails from today</span></div>
+                <div class="terminal-line"><span class="t-prompt">jarvis &gt;</span> <span class="t-text t-thinking">Processing...</span></div>
+                <div class="terminal-line"><span class="t-prompt">jarvis &gt;</span> <span class="t-text">Found 8 emails. 3 require action:</span></div>
+                <div class="terminal-line t-indent"><span class="t-text">→ Meeting rescheduled to 3pm</span></div>
+                <div class="terminal-line t-indent"><span class="t-text">→ PR review requested</span></div>
+                <div class="terminal-line t-indent"><span class="t-text">→ Invoice due Friday</span></div>
+                <div class="terminal-cursor">▋</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">OpenAI</span>
+              <span class="tag">Automation</span>
+            </div>
+            <h3 class="project-title">JARVIS Assistant</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Managing day-to-day tasks, information lookup, and workflow automation manually is an enormous time sink for developers and students.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A personal AI assistant built with Python and LLM APIs that handles scheduling, email summaries, code explanations, and custom automations through natural language.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 04 — UNO -->
+    <div class="project-block reveal" id="proj-uno">
+      <div class="project-number">04</div>
+      <div class="container">
+        <div class="project-layout project-layout--right">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">DSA</span>
+              <span class="tag">Terminal</span>
+            </div>
+            <h3 class="project-title">UNO Terminal Game</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Most data structures and algorithms projects are purely academic — they don't feel like real software. Building something playable forces real engineering decisions.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A fully-featured multiplayer UNO game in Java, running in terminal. Implements complex game state management, AI opponents, and all official UNO rules with clean OOP architecture.</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-screen project-screen--dark">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="screen-url">UNO.java — Game Engine</span>
+              </div>
+              <div class="project-screen-body mock-terminal mock-terminal--code">
+                <div class="code-line"><span class="c-keyword">public class</span> <span class="c-class">GameEngine</span> {</div>
+                <div class="code-line indent"><span class="c-keyword">private</span> Deck deck;</div>
+                <div class="code-line indent"><span class="c-keyword">private</span> List&lt;Player&gt; players;</div>
+                <div class="code-line indent"><span class="c-keyword">private</span> Card topCard;</div>
+                <div class="code-line">&nbsp;</div>
+                <div class="code-line indent"><span class="c-keyword">public void</span> <span class="c-fn">playTurn</span>(Player p) {</div>
+                <div class="code-line indent2"><span class="c-comment">// validate → execute → notify</span></div>
+                <div class="code-line indent2"><span class="c-keyword">if</span> (isValid(p.getCard())) {</div>
+                <div class="code-line indent3">applyEffect(p.getCard());</div>
+                <div class="code-line indent3">nextPlayer();</div>
+                <div class="code-line indent2">}</div>
+                <div class="code-line indent">}</div>
+                <div class="code-line">}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Project 05 — Hybrid Word Engine -->
+    <div class="project-block reveal" id="proj-hybrid">
+      <div class="project-number">05</div>
+      <div class="container">
+        <div class="project-layout project-layout--left">
+          <div class="project-visual">
+            <div class="project-screen project-screen--dark">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+                <span class="screen-url">trie-engine — autocomplete.py</span>
+              </div>
+              <div class="project-screen-body mock-terminal">
+                <div class="terminal-line"><span class="t-prompt">engine &gt;</span> <span class="t-text">query: "prog"</span></div>
+                <div class="terminal-line t-indent"><span class="t-text">→ programming  <span style="color:var(--fg-3)">[freq: 9821]</span></span></div>
+                <div class="terminal-line t-indent"><span class="t-text">→ progress     <span style="color:var(--fg-3)">[freq: 4302]</span></span></div>
+                <div class="terminal-line t-indent"><span class="t-text">→ program      <span style="color:var(--fg-3)">[freq: 3877]</span></span></div>
+                <div class="terminal-line"><span class="t-prompt">llm   &gt;</span> <span class="t-text">augmenting with context prediction…</span></div>
+                <div class="terminal-line t-indent"><span class="t-text" style="color:var(--accent)">→ programmer   <span style="color:var(--fg-3)">[llm score: 0.94]</span></span></div>
+                <div class="terminal-line"><span class="t-prompt">bench &gt;</span> <span class="t-text">latency: <span style="color:#4ade80">1.2ms</span>  baseline: 3.1ms  ↑ 60%</span></div>
+                <div class="terminal-cursor">▇</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">Trie DSA</span><span class="tag">LLM API</span><span class="tag">IEEE Paper</span>
+            </div>
+            <h3 class="project-title">Hybrid Word Engine</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Standard autocomplete engines rely solely on frequency lookup — no semantic awareness, slow on cold queries, no adaptability to context.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A frequency-aware Trie retrieval engine augmented with LLM-based word prediction, achieving 60% faster lexical lookup over baseline. Published findings as an IEEE-format research paper covering hybrid retrieval architectures and autocomplete optimization benchmarks.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 06 — SilentRisk -->
+    <div class="project-block reveal" id="proj-silentrisk">
+      <div class="project-number">06</div>
+      <div class="container">
+        <div class="project-layout project-layout--right">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">JWT</span>
+            </div>
+            <h3 class="project-title">SilentRisk</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Health risk analytics platforms suffer from slow API response times and inadequate security when handling large volumes of patient data in real time.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A high-performance backend that cut API response time by 40% via MongoDB query-level optimization, secured 500+ patient records with JWT + RBAC, and shipped a full GitHub Actions CI/CD pipeline automating lint, test, and deploy across every PR.</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-screen">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+                <span class="screen-url">silentrisk.app/dashboard</span>
+              </div>
+              <div class="project-screen-body" style="display:flex;padding:0">
+                <div class="mock-sidebar"><span></span><span></span><span></span><span></span></div>
+                <div class="mock-dashboard">
+                  <div class="mock-stats">
+                    <div class="mock-stat" style="position:relative;overflow:hidden">
+                      <div style="position:absolute;bottom:8px;left:10px;font-size:0.6rem;color:var(--accent);font-family:monospace">API ↓ 40%</div>
+                    </div>
+                    <div class="mock-stat"></div>
+                    <div class="mock-stat" style="position:relative;overflow:hidden">
+                      <div style="position:absolute;bottom:8px;left:10px;font-size:0.6rem;color:#4ade80;font-family:monospace">500+ secure</div>
+                    </div>
+                  </div>
+                  <div class="mock-chart"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 07 — StreamOS -->
+    <div class="project-block reveal" id="proj-streamOS">
+      <div class="project-number">07</div>
+      <div class="container">
+        <div class="project-layout project-layout--left">
+          <div class="project-visual">
+            <div class="project-screen project-screen--dark">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+                <span class="screen-url">StreamOS — frame_engine.cpp</span>
+              </div>
+              <div class="project-screen-body mock-terminal--code" style="padding:20px;min-height:260px">
+                <div class="code-line"><span class="c-comment">// Producer-consumer video buffer</span></div>
+                <div class="code-line"><span class="c-keyword">void</span> <span class="c-fn">processFrame</span>(Frame&amp; f) {</div>
+                <div class="code-line indent">queue.push(f); <span class="c-comment">// O(1)</span></div>
+                <div class="code-line indent">cv.notify_one();</div>
+                <div class="code-line">}</div>
+                <div class="code-line">&nbsp;</div>
+                <div class="code-line"><span class="c-comment">// Benchmark results</span></div>
+                <div class="code-line"><span class="c-keyword">// baseline:</span> <span style="color:#f87171">58.4ms/frame</span></div>
+                <div class="code-line"><span class="c-keyword">// optimized:</span> <span style="color:#4ade80">38.0ms/frame ↓ 35%</span></div>
+                <div class="code-line"><span class="c-keyword">// throughput:</span> <span style="color:var(--accent)">26.3 fps ↑</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">C++</span><span class="tag">Concurrency</span><span class="tag">System Design</span><span class="tag">Benchmarking</span>
+            </div>
+            <h3 class="project-title">StreamOS</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Real-time video processing pipelines bottleneck under high frame throughput due to sequential processing and inefficient memory allocation.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A C++ video processing engine using concurrent queues and optimized memory allocation, reducing frame-processing latency by 35%. Implemented producer-consumer buffering for continuous real-time frame handling with full throughput benchmarking docs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 08 — Smart Folder Manager -->
+    <div class="project-block reveal" id="proj-smartfolder">
+      <div class="project-number">08</div>
+      <div class="container">
+        <div class="project-layout project-layout--right">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">OS Module</span><span class="tag">Automation</span>
+            </div>
+            <h3 class="project-title">Smart Folder Manager</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Manually sorting thousands of files across nested directories is slow, error-prone, and impossible to scale.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>Python automation scripts using OS-module rule engines that cut manual sorting effort by 80% across 1,000+ file collections. Supports categorization by extension, date, naming convention, and custom taxonomy with automated renaming and near-zero misclassification.</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-screen project-screen--dark">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+                <span class="screen-url">smart_folder.py — organizing…</span>
+              </div>
+              <div class="project-screen-body mock-terminal" style="min-height:260px">
+                <div class="terminal-line"><span class="t-prompt">scan &gt;</span> <span class="t-text">1,247 files found</span></div>
+                <div class="terminal-line"><span class="t-prompt">sort &gt;</span> <span class="t-text">applying rule engine…</span></div>
+                <div class="terminal-line t-indent"><span class="t-text" style="color:#4ade80">→ /images/   — 312 files</span></div>
+                <div class="terminal-line t-indent"><span class="t-text" style="color:#7dd3fc">→ /docs/     — 489 files</span></div>
+                <div class="terminal-line t-indent"><span class="t-text" style="color:#c084fc">→ /code/     — 201 files</span></div>
+                <div class="terminal-line t-indent"><span class="t-text" style="color:var(--fg-3)">→ /misc/     — 245 files</span></div>
+                <div class="terminal-line"><span class="t-prompt">done &gt;</span> <span class="t-text">1,247 sorted. <span style="color:var(--accent)">0 errors.</span></span></div>
+                <div class="terminal-cursor">▇</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 09 — Realtime Chat -->
+    <div class="project-block reveal" id="proj-chat">
+      <div class="project-number">09</div>
+      <div class="container">
+        <div class="project-layout project-layout--left">
+          <div class="project-visual">
+            <div class="project-screen">
+              <div class="project-screen-header">
+                <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+                <span class="screen-url">chat.app — live</span>
+              </div>
+              <div class="project-screen-body chat-mock">
+                <div class="chat-messages">
+                  <div class="chat-msg chat-msg--them"><div class="chat-bubble">Hey, is the server live?</div><span class="chat-time">10:41</span></div>
+                  <div class="chat-msg chat-msg--me"><div class="chat-bubble">Yeah, Firebase synced in 120ms</div><span class="chat-time">10:41</span></div>
+                  <div class="chat-msg chat-msg--them"><div class="chat-bubble">Authenticated via JWT?</div><span class="chat-time">10:42</span></div>
+                  <div class="chat-msg chat-msg--me"><div class="chat-bubble">Yep. Multi-user, concurrent 😎</div><span class="chat-time">10:42</span></div>
+                  <div class="chat-status"><span class="chat-dot"></span> 3 users online</div>
+                </div>
+                <div class="chat-input-bar">
+                  <div class="chat-input-mock">Type a message…</div>
+                  <div class="chat-send">→</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Java</span><span class="tag">Firebase</span><span class="tag">Real-time</span><span class="tag">Auth</span>
+            </div>
+            <h3 class="project-title">Realtime Chat Infrastructure</h3>
+            <div class="project-meta">
+              <div class="project-problem">
+                <span class="meta-label">Problem</span>
+                <p>Building low-latency multi-user chat that stays consistent across clients requires careful handling of concurrent events, auth, and cloud sync.</p>
+              </div>
+              <div class="project-solution">
+                <span class="meta-label">Solution</span>
+                <p>A real-time multi-user chat system in Java backed by Firebase — delivering low-latency message sync, cloud-hosted authentication, and concurrent event handling that scales cleanly across active sessions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       HACKATHON WINS
+  ============================================================ -->
+  <section class="hacks section" id="hackathons">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">04 — Achievements</div>
+        <h2 class="section-title">Hackathon<br /><em>wins.</em></h2>
+      </div>
+      <div class="hacks-grid">
+
+        <div class="hack-card reveal">
+          <div class="hack-trophy">🏆</div>
+          <div class="hack-place">Selected</div>
+          <h3 class="hack-name">Smart India Hackathon — Internal Round</h3>
+          <p class="hack-desc">
+            Built an AI-powered grievance redressal platform that intelligently routes, prioritises, and resolves citizen complaints using NLP pipelines and automated escalation logic. Competed against 30+ college teams.
+          </p>
+          <div class="hack-meta">
+            <div class="hack-tags">
+              <span class="tag">Python</span>
+              <span class="tag">NLP</span>
+              <span class="tag">React</span>
+              <span class="tag">AI</span>
+            </div>
+            <span class="hack-year">2024</span>
+          </div>
+        </div>
+
+        <div class="hack-card reveal">
+          <div class="hack-trophy">🥉</div>
+          <div class="hack-place">3rd Prize</div>
+          <h3 class="hack-name">SheLeads 2.0 — Presidency College, Bangalore</h3>
+          <p class="hack-desc">
+            Selected to participate in SheLeads 2.0, a national-level hackathon hosted at Presidency College, Bangalore. Built a platform aimed at empowering women entrepreneurs with AI-driven mentorship matching and resource discovery tools.
+          </p>
+          <div class="hack-meta">
+            <div class="hack-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">AI</span>
+              <span class="tag">Bangalore</span>
+            </div>
+            <span class="hack-year">2024</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATS BAR — CGPA
+  ============================================================ -->
+  <div class="cgpa-bar reveal" id="cgpaBar">
+    <div class="container">
+      <div class="cgpa-inner">
+        <div class="cgpa-left">
+          <span class="cgpa-label">Current CGPA</span>
+          <span class="cgpa-score" id="cgpaScore">0.00</span>
+          <span class="cgpa-max">/ 10</span>
+        </div>
+        <div class="cgpa-semesters">
+          <div class="sem-block">
+            <span class="sem-num">9.455</span>
+            <span class="sem-label">Sem I</span>
+          </div>
+          <div class="sem-divider"></div>
+          <div class="sem-block">
+            <span class="sem-num">9.810</span>
+            <span class="sem-label">Sem II</span>
+          </div>
+          <div class="sem-divider"></div>
+          <div class="sem-block">
+            <span class="sem-num">9.61</span>
+            <span class="sem-label">Sem III</span>
+          </div>
+          <div class="sem-divider"></div>
+          <div class="sem-block">
+            <span class="sem-num">9.850</span>
+            <span class="sem-label">Sem IV</span>
+          </div>
+        </div>
+        <div class="cgpa-badge">Top Performer</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       INTERACTIVE TERMINAL SECTION
+  ============================================================ -->
+  <section class="terminal-section section" id="terminal">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">04 — Interactive</div>
+        <h2 class="section-title">Talk to my<br /><em>portfolio.</em></h2>
+        <p class="terminal-intro">Type commands to explore. Try <code>help</code> to start.</p>
+      </div>
+
+      <div class="terminal-wrap reveal">
+        <div class="term-window">
+          <div class="term-header">
+            <div class="term-dots">
+              <span class="dot dot-r"></span>
+              <span class="dot dot-y"></span>
+              <span class="dot dot-g"></span>
+            </div>
+            <span class="term-title">anirudh@portfolio:~$</span>
+            <span class="term-status" id="termStatus">ready</span>
+          </div>
+          <div class="term-body" id="termBody">
+            <div class="term-welcome">
+              <div class="tw-line">Welcome to Anirudh's interactive portfolio terminal.</div>
+              <div class="tw-line tw-dim">Type <span class="tw-accent">help</span> to see all available commands.</div>
+              <div class="tw-line tw-dim">Or just start typing — I can handle it.</div>
+            </div>
+            <div class="term-output" id="termOutput"></div>
+          </div>
+          <div class="term-input-row">
+            <span class="term-prompt-sym">❯</span>
+            <input
+              type="text"
+              class="term-input"
+              id="termInput"
+              placeholder="type a command..."
+              autocomplete="off"
+              autocorrect="off"
+              spellcheck="false"
+              aria-label="Terminal command input"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-top reveal">
+          <div class="section-label">05 — Contact</div>
+          <h2 class="contact-title">
+            Let's build<br />something<br /><em>together.</em>
+          </h2>
+          <p class="contact-sub">
+            Open to internships, collaborations, freelance projects, and interesting conversations. If you have something worth building — let's talk.
+          </p>
+          <a href="mailto:annirudhpande@gmail.com" class="contact-email-link" id="emailLink">
+            annirudhpande<span>@</span>gmail.com
+          </a>
+        </div>
+
+        <div class="contact-links reveal">
+          <a href="https://github.com/Anirudhpande" target="_blank" rel="noopener" class="contact-social">
+            <div class="social-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </div>
+            <div class="social-info">
+              <span class="social-label">GitHub</span>
+              <span class="social-handle">@Anirudhpande</span>
+            </div>
+            <div class="social-arrow">→</div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/anirudh-pandey-634227329/" target="_blank" rel="noopener" class="contact-social">
+            <div class="social-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="social-info">
+              <span class="social-label">LinkedIn</span>
+              <span class="social-handle">Anirudh Pandey</span>
+            </div>
+            <div class="social-arrow">→</div>
+          </a>
+
+          <a href="mailto:annirudhpande@gmail.com" class="contact-social">
+            <div class="social-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="social-info">
+              <span class="social-label">Email</span>
+              <span class="social-handle">annirudhpande@gmail.com</span>
+            </div>
+            <div class="social-arrow">→</div>
+          </a>
+
+          <a href="resume.pdf" class="contact-social contact-social--resume" download="Anirudh_Pandey_Resume.pdf">
+            <div class="social-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <div class="social-info">
+              <span class="social-label">Resume</span>
+              <span class="social-handle">Download PDF</span>
+            </div>
+            <div class="social-arrow">↓</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-name">Anirudh Pandey</span>
+      <span class="footer-copy">Designed & built with intent — 2026</span>
+      <a href="#hero" class="footer-back">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
